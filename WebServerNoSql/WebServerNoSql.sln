@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2013
+VisualStudioVersion = 12.0.40629.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebServerNoSql", "WebServerNoSql\WebServerNoSql.csproj", "{75261616-4F0A-41F1-BB4A-028AE7D73CA5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "_GLOBAL", "_GLOBAL\_GLOBAL.csproj", "{5C64F863-574A-4F83-A80C-D7B7D9061C80}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebSite", "WebSite\WebSite.csproj", "{D2FB0168-E4B2-4FFF-ADCA-14D0201EA209}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{75261616-4F0A-41F1-BB4A-028AE7D73CA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75261616-4F0A-41F1-BB4A-028AE7D73CA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75261616-4F0A-41F1-BB4A-028AE7D73CA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75261616-4F0A-41F1-BB4A-028AE7D73CA5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5C64F863-574A-4F83-A80C-D7B7D9061C80}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C64F863-574A-4F83-A80C-D7B7D9061C80}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C64F863-574A-4F83-A80C-D7B7D9061C80}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C64F863-574A-4F83-A80C-D7B7D9061C80}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D2FB0168-E4B2-4FFF-ADCA-14D0201EA209}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D2FB0168-E4B2-4FFF-ADCA-14D0201EA209}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D2FB0168-E4B2-4FFF-ADCA-14D0201EA209}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D2FB0168-E4B2-4FFF-ADCA-14D0201EA209}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

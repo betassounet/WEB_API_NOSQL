@@ -1,0 +1,5 @@
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebSite\bin\WebSite.dll.config
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebSite\bin\WebSite.dll
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebSite\bin\WebSite.pdb
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebSite\obj\Debug\WebSite.dll
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebSite\obj\Debug\WebSite.pdb

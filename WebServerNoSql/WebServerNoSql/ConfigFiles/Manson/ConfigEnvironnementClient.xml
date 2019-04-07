@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XmlConfigEnvironnementClient xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <NomClient>MANSON</NomClient>
+  <listEnvironnementExecution>
+    <EnvironnementExecution NomEnvironnement="DEV1" IsDefault="true">
+      <listConnexionDB>
+        
+        <ConnexionDB NomConnectionBDD="BDDProcess" ToConnect="true" ModeConnectionString="true" NomServeur="FAUVEL-PORTABLE\SQLEXPRESS2014" NomDB="CADAVAL_XXProcessV3" NomModel="EF5.BdModel.ModelDBxxProcessV3" UserId="sa" Password="mafepb" ExtraConnectionStringOdbc="" />
+        <!--<ConnexionDB NomConnectionBDD="BDDProcess" ToConnect="true" ModeConnectionString="true" NomServeur="10.10.12.7" NomDB="CADAVAL_XXProcessV3" NomModel="EF5.BdModel.ModelDBxxProcessV3" UserId="sa" Password="mafepb" ExtraConnectionStringOdbc="" />-->
+		
+        <ConnexionDB NomConnectionBDD="BDDProcessV4" ToConnect="true" ModeConnectionString="true" NomServeur="FAUVEL-PORTABLE\SQLEXPRESS2014" NomDB="XXProcessV4" NomModel="EF5.ModelxxProcessV4" UserId="sa" Password="mafepb" ExtraConnectionStringOdbc="" />
+		
+        <ConnexionDB NomConnectionBDD="BDDEchange" ToConnect="true" ModeConnectionString="true" NomServeur="FAUVEL-PORTABLE\SQLEXPRESS2014" NomDB="CADAVAL_EchangeAKANEA" NomModel="EF5.ModelEchangeWoopackAkanea" UserId="sa" Password="mafepb" ExtraConnectionStringOdbc="" />
+    <!--<ConnexionDB NomConnectionBDD="BDDEchange" ToConnect="true" ModeConnectionString="true" NomServeur="10.10.12.7" NomDB="EchangeAKANEA" NomModel="EF5.ModelEchangeWoopackAkanea" UserId="sa" Password="mafepb" ExtraConnectionStringOdbc="" />-->
+      
+      </listConnexionDB>
+      <connexionServeurPrint ToConnect="true" sServeurWCF="127.0.0.1" pathConfigSerciceMoteur="D:\ServiceMoteurImpression\Fichierini.config" IsMoteurOnThisHost="true" VersionGestionnaire="V1">
+        <ListNomImprimanteToConnect />
+      </connexionServeurPrint>
+      <listConnexionOrpheaWeb>
+        <ConnexionOrpheaWeb NomOrphea="Orphea1" ToConnect="true" UrlApi="http://localhost:49567/" ListFonctionAutorisee="*" />
+        <ConnexionOrpheaWeb NomOrphea="Orphea2" ToConnect="true" UrlApi="http://localhost:49567/" ListFonctionAutorisee="*" />
+        <!--<ConnexionOrpheaWeb NomOrphea="Orphea1" ToConnect="true" UrlApi="http://localhost:55673/" ListFonctionAutorisee="*" />
+        <ConnexionOrpheaWeb NomOrphea="Orphea2" ToConnect="true" UrlApi="http://localhost:55673/" ListFonctionAutorisee="*" />-->
+      </listConnexionOrpheaWeb>
+      <configWebInterface>
+        <ListeMenuVisibles>
+          <string>showProcess</string>
+          <string>showPrinterData</string>
+        </ListeMenuVisibles>
+        <ListeShortButton>
+          <ConfigShortButton>
+            <BtnName>TPrint</BtnName>
+            <BtnClick>Printer</BtnClick>
+          </ConfigShortButton>
+        </ListeShortButton>
+      </configWebInterface>
+    </EnvironnementExecution>
+    <EnvironnementExecution NomEnvironnement="DEV2" IsDefault="true">
+      <listConnexionDB>
+        <ConnexionDB NomConnectionBDD="BDDProcess" ToConnect="true" ModeConnectionString="true" NomServeur="COOPVALTRACK\SQLEXPRESS" NomDB="CADAVAL_XXProcessV3" NomModel="EF5.BdModel.ModelDBxxProcessV3" UserId="sa" Password="MAF63epb63" ExtraConnectionStringOdbc="" />
+        <ConnexionDB NomConnectionBDD="BDDEchange" ToConnect="true" ModeConnectionString="true" NomServeur="COOPVALTRACK\SQLEXPRESS" NomDB="EchangeAKANEA" NomModel="EF5.ModelEchangeWoopackAkanea" UserId="sa" Password="MAF63epb63" ExtraConnectionStringOdbc="" />        
+      </listConnexionDB>
+      <connexionServeurPrint ToConnect="true" sServeurWCF="127.0.0.1" pathConfigSerciceMoteur="C:\MAF\ServiceWindows\Printer\WinServPrint\fichierini.config" IsMoteurOnThisHost="true" VersionGestionnaire="V1">
+        <ListNomImprimanteToConnect />
+      </connexionServeurPrint>
+      <listConnexionOrpheaWeb>
+        <ConnexionOrpheaWeb NomOrphea="Orphea1" ToConnect="true" UrlApi="http://192.168.111.2/OrpheaWeb/" ListFonctionAutorisee="*" />
+		    <ConnexionOrpheaWeb NomOrphea="Orphea2" ToConnect="true" UrlApi="http://192.168.112.2/OrpheaWeb/" ListFonctionAutorisee="*" />
+      </listConnexionOrpheaWeb>
+      <configWebInterface>
+        <ListeMenuVisibles>
+          <string>showProcess</string>
+          <string>showPrinterData</string>
+        </ListeMenuVisibles>
+        <ListeShortButton>
+          <ConfigShortButton>
+            <BtnName>TPrint</BtnName>
+            <BtnClick>Printer</BtnClick>
+          </ConfigShortButton>
+        </ListeShortButton>
+      </configWebInterface>
+    </EnvironnementExecution>
+  </listEnvironnementExecution>
+  <listTypeFileConfigNeeded>
+  </listTypeFileConfigNeeded>
+</XmlConfigEnvironnementClient>

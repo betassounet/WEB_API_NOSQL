@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XmlConfigClientImpression xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <listConfigAttributionImprimante>
+    <ConfigAttributionImprimante NomImprimante="ImprimanteColis1" NomImprimanteMoteur="Printer 1" TypePointImpression="NC" AdresseIP="192.168.112.150" MasqueDefaut="MonMasque" />
+    <ConfigAttributionImprimante NomImprimante="ImprimanteColis2" NomImprimanteMoteur="Printer 2" TypePointImpression="NC" AdresseIP="192.168.112.151" MasqueDefaut="MonMasque" />
+    <ConfigAttributionImprimante NomImprimante="ImprimanteColis3" NomImprimanteMoteur="Printer 3" TypePointImpression="NC" AdresseIP="192.168.112.152" MasqueDefaut="MonMasque" />
+    <ConfigAttributionImprimante NomImprimante="ImprimantePalette" NomImprimanteMoteur="Printer 4" TypePointImpression="NC" AdresseIP="192.168.112.154" MasqueDefaut="MonMasque" />
+  </listConfigAttributionImprimante>
+  <impressionResolutionVariables>
+    <DefaultListVariableMasqueCodesoft>
+      <VariableMasqueCodesoft NomMasque="Bamco.lab" NomVariable="PHC" NomVariableDATA="Print_PHC" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="Bamco.lab" NomVariable="PackType" NomVariableDATA="Print_PackType" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="Bamco.lab" NomVariable="Class" NomVariableDATA="Print_Class" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="Bamco.lab" NomVariable="Barcode" NomVariableDATA="" IsDefine="false" />
+      <VariableMasqueCodesoft NomMasque="Bamco.lab" NomVariable="PackLine" NomVariableDATA="Print_PackLine" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="Bamco.lab" NomVariable="BatchNo" NomVariableDATA="Print_BatchNo" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="Bamco.lab" NomVariable="Empty1" NomVariableDATA="Print_Empty" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="Bamco.lab" NomVariable="Diameter" NomVariableDATA="Print_Diameter" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="Bamco.lab" NomVariable="Var" NomVariableDATA="Print_Var" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="Bamco.lab" NomVariable="Count" NomVariableDATA="Print_Count" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="Bamco.lab" NomVariable="InspectionGroup" NomVariableDATA="Print_InspectionGroup" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="Bamco.lab" NomVariable="PUC" NomVariableDATA="Print_PUC" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="Bamco.lab" NomVariable="InnerPack" NomVariableDATA="Print_InnerPack" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="Bamco.lab" NomVariable="GGN" NomVariableDATA="Print_GGN" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="Bamco.lab" NomVariable="PickingRef" NomVariableDATA="Print_PickingRef" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="Bamco.lab" NomVariable="Comm" NomVariableDATA="Print_Comm" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="Bamco.lab" NomVariable="GLN" NomVariableDATA="Print_GLN" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="Palette.lab" NomVariable="DateFabrication" NomVariableDATA="" IsDefine="false" />
+      <VariableMasqueCodesoft NomMasque="Palette.lab" NomVariable="Numero" NomVariableDATA="" IsDefine="false" />
+      <VariableMasqueCodesoft NomMasque="Palette.lab" NomVariable="NumeroSemaine" NomVariableDATA="" IsDefine="false" />
+      <VariableMasqueCodesoft NomMasque="Palette.lab" NomVariable="CouleurParApport" NomVariableDATA="" IsDefine="false" />
+      <VariableMasqueCodesoft NomMasque="Palette.lab" NomVariable="NumeroApportFrulog" NomVariableDATA="" IsDefine="false" />
+      <VariableMasqueCodesoft NomMasque="Palette.lab" NomVariable="PoidsNet" NomVariableDATA="" IsDefine="false" />
+      <VariableMasqueCodesoft NomMasque="Palette.lab" NomVariable="NombreColisParApport" NomVariableDATA="" IsDefine="false" />
+      <VariableMasqueCodesoft NomMasque="Palette.lab" NomVariable="CodeProducteur" NomVariableDATA="" IsDefine="false" />
+      <VariableMasqueCodesoft NomMasque="Palette.lab" NomVariable="JourSemaine" NomVariableDATA="" IsDefine="false" />
+      <VariableMasqueCodesoft NomMasque="Palette.lab" NomVariable="ImageCouleur2" NomVariableDATA="" IsDefine="false" />
+      <VariableMasqueCodesoft NomMasque="Palette.lab" NomVariable="ImageCouleur3" NomVariableDATA="" IsDefine="false" />
+      <VariableMasqueCodesoft NomMasque="Palette.lab" NomVariable="TypePalette" NomVariableDATA="" IsDefine="false" />
+      <VariableMasqueCodesoft NomMasque="Palette.lab" NomVariable="ImageCouleur1" NomVariableDATA="" IsDefine="false" />
+      <VariableMasqueCodesoft NomMasque="Palette.lab" NomVariable="TypeColis" NomVariableDATA="" IsDefine="false" />
+      <VariableMasqueCodesoft NomMasque="Palette.lab" NomVariable="CodeParcelle" NomVariableDATA="" IsDefine="false" />
+      <VariableMasqueCodesoft NomMasque="Palette.lab" NomVariable="Couleur" NomVariableDATA="" IsDefine="false" />
+      <VariableMasqueCodesoft NomMasque="Palette.lab" NomVariable="Marque" NomVariableDATA="" IsDefine="false" />
+      <VariableMasqueCodesoft NomMasque="Palette.lab" NomVariable="Calibre" NomVariableDATA="" IsDefine="false" />
+      <VariableMasqueCodesoft NomMasque="Palette.lab" NomVariable="NombreColis" NomVariableDATA="" IsDefine="false" />
+      <VariableMasqueCodesoft NomMasque="BamcoBig.lab" NomVariable="PHC" NomVariableDATA="Print_PHC" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBig.lab" NomVariable="PackType" NomVariableDATA="Print_PackType" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBig.lab" NomVariable="Class" NomVariableDATA="Print_Class" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBig.lab" NomVariable="Barcode" NomVariableDATA="" IsDefine="false" />
+      <VariableMasqueCodesoft NomMasque="BamcoBig.lab" NomVariable="PackLine" NomVariableDATA="Print_PackLine" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBig.lab" NomVariable="BatchNo" NomVariableDATA="Print_BatchNo" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBig.lab" NomVariable="Empty1" NomVariableDATA="Print_Empty" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBig.lab" NomVariable="Diameter" NomVariableDATA="Print_Diameter" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBig.lab" NomVariable="Var" NomVariableDATA="Print_Var" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBig.lab" NomVariable="Count" NomVariableDATA="Print_Count" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBig.lab" NomVariable="InspectionGroup" NomVariableDATA="Print_InspectionGroup" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBig.lab" NomVariable="PUC" NomVariableDATA="Print_PUC" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBig.lab" NomVariable="InnerPack" NomVariableDATA="Print_InnerPack" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBig.lab" NomVariable="GGN" NomVariableDATA="Print_GGN" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBig.lab" NomVariable="PickingRef" NomVariableDATA="Print_PickingRef" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBig.lab" NomVariable="Comm" NomVariableDATA="Print_Comm" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBig.lab" NomVariable="GLN" NomVariableDATA="Print_GLN" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBigGoede.lab" NomVariable="PHC" NomVariableDATA="Print_PHC" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBigGoede.lab" NomVariable="PackType" NomVariableDATA="Print_PackType" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBigGoede.lab" NomVariable="Class" NomVariableDATA="Print_Class" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBigGoede.lab" NomVariable="Barcode" NomVariableDATA="" IsDefine="false" />
+      <VariableMasqueCodesoft NomMasque="BamcoBigGoede.lab" NomVariable="PackLine" NomVariableDATA="Print_PackLine" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBigGoede.lab" NomVariable="BatchNo" NomVariableDATA="Print_BatchNo" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBigGoede.lab" NomVariable="Empty1" NomVariableDATA="Print_Empty" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBigGoede.lab" NomVariable="Diameter" NomVariableDATA="Print_Diameter" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBigGoede.lab" NomVariable="Var" NomVariableDATA="Print_Var" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBigGoede.lab" NomVariable="Count" NomVariableDATA="Print_Count" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBigGoede.lab" NomVariable="InspectionGroup" NomVariableDATA="Print_InspectionGroup" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBigGoede.lab" NomVariable="PUC" NomVariableDATA="Print_PUC" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBigGoede.lab" NomVariable="InnerPack" NomVariableDATA="Print_InnerPack" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBigGoede.lab" NomVariable="GGN" NomVariableDATA="Print_GGN" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBigGoede.lab" NomVariable="PickingRef" NomVariableDATA="Print_PickingRef" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBigGoede.lab" NomVariable="Comm" NomVariableDATA="Print_Comm" IsDefine="true" />
+      <VariableMasqueCodesoft NomMasque="BamcoBigGoede.lab" NomVariable="GLN" NomVariableDATA="Print_GLN" IsDefine="true" />
+    </DefaultListVariableMasqueCodesoft>
+  </impressionResolutionVariables>
+</XmlConfigClientImpression>

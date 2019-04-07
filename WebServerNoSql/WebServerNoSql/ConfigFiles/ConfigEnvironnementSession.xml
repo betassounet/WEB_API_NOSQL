@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XmlEnvironnementSession xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <AutoStartSurClient>true</AutoStartSurClient>
+  <AutoStartClientName>Manson</AutoStartClientName>
+  <listEnvironnementExecutionDefault>
+    <EnvironnementExecution NomEnvironnement="DEV1" IsDefault="true">
+      <listConnexionDB>
+        <ConnexionDB NomConnectionBDD="BDDProcess" ToConnect="true" ModeConnectionString="true" NomServeur="FAUVEL-PORTABLE\SQLEXPRESS" NomDB="XXPackingProcessV3" NomModel="BdModel.ModelDBxxProcessV3" ExtraConnectionStringOdbc="" />
+        <ConnexionDB NomConnectionBDD="BDDOrphea5" ToConnect="true" ModeConnectionString="true" NomServeur="FAUVEL-PORTABLE\SQLEXPRESS" NomDB="ProductionPommeLomagne" NomModel="DbModel.ModelProductionV50" ExtraConnectionStringOdbc="Dsn=OdbcProdV50PommeLomagne;uid=sa;pwd=mafepb;" />
+      </listConnexionDB>
+      <connexionServeurPrint ToConnect="true" sServeurWCF="127.0.0.1" pathConfigSerciceMoteur="D:\ServiceMoteurImpression\fichierini.config" IsMoteurOnThisHost="true" VersionGestionnaire="V1">
+        <ListNomImprimanteToConnect />
+      </connexionServeurPrint>
+      <listConnexionOrpheaWeb />
+      <configWebInterface>
+        <ListeMenuVisibles>
+          <string>showProcess</string>
+          <string>showPrinterData</string>
+        </ListeMenuVisibles>
+        <ListeShortButton>
+          <ConfigShortButton>
+            <BtnName>TPrint</BtnName>
+            <BtnClick>Printer</BtnClick>
+          </ConfigShortButton>
+        </ListeShortButton>
+      </configWebInterface>
+    </EnvironnementExecution>
+    <EnvironnementExecution NomEnvironnement="DEV2" IsDefault="true">
+      <listConnexionDB>
+        <ConnexionDB NomConnectionBDD="BDDProcess" ToConnect="true" ModeConnectionString="true" NomServeur="FAUVEL-PORTABLE\SQLEXPRESS" NomDB="XXPackingProcessV3" NomModel="BdModel.ModelDBxxProcessV3" ExtraConnectionStringOdbc="" />
+        <ConnexionDB NomConnectionBDD="BDDOrphea5" ToConnect="true" ModeConnectionString="true" NomServeur="FAUVEL-PORTABLE\SQLEXPRESS" NomDB="ProductionPommeLomagne" NomModel="DbModel.ModelProductionV50" ExtraConnectionStringOdbc="Dsn=OdbcProdV50PommeLomagne;uid=sa;pwd=mafepb;" />
+      </listConnexionDB>
+      <connexionServeurPrint ToConnect="true" sServeurWCF="127.0.0.1" pathConfigSerciceMoteur="D:\ServiceMoteurImpression\fichierini.config" IsMoteurOnThisHost="true" VersionGestionnaire="V1">
+        <ListNomImprimanteToConnect />
+      </connexionServeurPrint>
+      <listConnexionOrpheaWeb />
+      <configWebInterface>
+        <ListeMenuVisibles>
+          <string>showProcess</string>
+          <string>showPrinterData</string>
+        </ListeMenuVisibles>
+        <ListeShortButton>
+          <ConfigShortButton>
+            <BtnName>TPrint</BtnName>
+            <BtnClick>Printer</BtnClick>
+          </ConfigShortButton>
+        </ListeShortButton>
+      </configWebInterface>
+    </EnvironnementExecution>
+  </listEnvironnementExecutionDefault>
+</XmlEnvironnementSession>

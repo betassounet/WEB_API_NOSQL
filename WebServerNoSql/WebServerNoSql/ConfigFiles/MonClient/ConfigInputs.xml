@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XmlConfigInputs xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <listCodeBarreDef>
+    <CodeBarreDef TypeCode="Code39" NbreDigits="12" TypeTableOrigineBinding="PaloxOrphea5">
+      <listItemDecoupeCode>
+        <ItemDecoupeCode Offset="0" NbreDigit="12" CheckFixedValue="" TypeFieldData="CodePalox" />
+      </listItemDecoupeCode>
+    </CodeBarreDef>
+  </listCodeBarreDef>
+  <critereHierarchie>
+    <listCritereStock>
+      <CritereStock>
+        <NomFiltre>Test</NomFiltre>
+        <CodeCritere>Espece</CodeCritere>
+        <listCritereStock>
+          <CritereStock>
+            <NomFiltre />
+            <CodeCritere>Variete</CodeCritere>
+            <listCritereStock>
+              <CritereStock>
+                <NomFiltre />
+                <CodeCritere>NomArticle</CodeCritere>
+                <listCritereStock />
+              </CritereStock>
+            </listCritereStock>
+          </CritereStock>
+        </listCritereStock>
+      </CritereStock>
+    </listCritereStock>
+  </critereHierarchie>
+  <listDataBindingTable>
+    <DataBindingTable TypeTableOrigine="PaloxOrphea5" ToTransfertToProcessInputStock="true">
+      <configTransfert dtMinUpLoad="0001-01-01T00:00:00" dtMaxUpLoad="0001-01-01T00:00:00" />
+      <listRegleChampTable>
+        <RegleChampTable NomChampOrigine="Numero_palox" ToCodeCritere="Numero_palox" ToNomCritere="Numero_palox" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Numero_produit" ToCodeCritere="Numero_produit" ToNomCritere="Numero_produit" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Nom_article" ToCodeCritere="Nom_article" ToNomCritere="Nom_article" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Poids" ToCodeCritere="Poids" ToNomCritere="Poids" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Code_article" ToCodeCritere="Code_article" ToNomCritere="Code_article" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Numero_lot" ToCodeCritere="Numero_lot" ToNomCritere="Numero_lot" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Cumul" ToCodeCritere="Cumul" ToNomCritere="Cumul" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Validation_maf" ToCodeCritere="Validation_maf" ToNomCritere="Validation_maf" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Validation_externe" ToCodeCritere="Validation_externe" ToNomCritere="Validation_externe" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="String_palox_libre1" ToCodeCritere="String_palox_libre1" ToNomCritere="String_palox_libre1" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="String_palox_libre2" ToCodeCritere="String_palox_libre2" ToNomCritere="String_palox_libre2" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="String_palox_libre3" ToCodeCritere="String_palox_libre3" ToNomCritere="String_palox_libre3" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Int_palox_libre1" ToCodeCritere="Int_palox_libre1" ToNomCritere="Int_palox_libre1" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Int_palox_libre2" ToCodeCritere="Int_palox_libre2" ToNomCritere="Int_palox_libre2" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Int_palox_libre3" ToCodeCritere="Int_palox_libre3" ToNomCritere="Int_palox_libre3" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Code_cumul" ToCodeCritere="Code_cumul" ToNomCritere="Code_cumul" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Code_adherent_max" ToCodeCritere="Code_adherent_max" ToNomCritere="Code_adherent_max" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Code_parcelle" ToCodeCritere="Code_parcelle" ToNomCritere="Code_parcelle" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Nom_parcelle" ToCodeCritere="Nom_parcelle" ToNomCritere="Nom_parcelle" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Code_variete" ToCodeCritere="Code_variete" ToNomCritere="Code_variete" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Nom_variete" ToCodeCritere="Nom_variete" ToNomCritere="Nom_variete" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Code_clone" ToCodeCritere="Code_clone" ToNomCritere="Code_clone" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Nom_clone" ToCodeCritere="Nom_clone" ToNomCritere="Nom_clone" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Code_adherent" ToCodeCritere="Code_adherent" ToNomCritere="Code_adherent" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Nom_adherent" ToCodeCritere="Nom_adherent" ToNomCritere="Nom_adherent" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Numero_bon_apport" ToCodeCritere="Numero_bon_apport" ToNomCritere="Numero_bon_apport" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Reference" ToCodeCritere="Reference" ToNomCritere="Reference" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Nom_espece" ToCodeCritere="Nom_espece" ToNomCritere="Nom_espece" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Code_espece" ToCodeCritere="Code_espece" ToNomCritere="Code_espece" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Commentaire" ToCodeCritere="Commentaire" ToNomCritere="Commentaire" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="String_lot_libre1" ToCodeCritere="String_lot_libre1" ToNomCritere="String_lot_libre1" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="String_lot_libre2" ToCodeCritere="String_lot_libre2" ToNomCritere="String_lot_libre2" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="String_lot_libre3" ToCodeCritere="String_lot_libre3" ToNomCritere="String_lot_libre3" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="String_lot_libre4" ToCodeCritere="String_lot_libre4" ToNomCritere="String_lot_libre4" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="String_lot_libre5" ToCodeCritere="String_lot_libre5" ToNomCritere="String_lot_libre5" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Int_lot_libre1" ToCodeCritere="Int_lot_libre1" ToNomCritere="Int_lot_libre1" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Int_lot_libre2" ToCodeCritere="Int_lot_libre2" ToNomCritere="Int_lot_libre2" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Int_lot_libre3" ToCodeCritere="Int_lot_libre3" ToNomCritere="Int_lot_libre3" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Int_lot_libre4" ToCodeCritere="Int_lot_libre4" ToNomCritere="Int_lot_libre4" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Int_lot_libre5" ToCodeCritere="Int_lot_libre5" ToNomCritere="Int_lot_libre5" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Type_palox" ToCodeCritere="Type_palox" ToNomCritere="Type_palox" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Code_cahier_charge" ToCodeCritere="Code_cahier_charge" ToNomCritere="Code_cahier_charge" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Code_article_caracteristique" ToCodeCritere="Code_article_caracteristique" ToNomCritere="Code_article_caracteristique" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Nom_article_caracteristique" ToCodeCritere="Nom_article_caracteristique" ToNomCritere="Nom_article_caracteristique" ToTypeCritere="" ActionChamp="" />
+        <RegleChampTable NomChampOrigine="Reference_lot_repasse" ToCodeCritere="Reference_lot_repasse" ToNomCritere="Reference_lot_repasse" ToTypeCritere="" ActionChamp="" />
+      </listRegleChampTable>
+    </DataBindingTable>
+  </listDataBindingTable>
+</XmlConfigInputs>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XmlConfigGlobalVariable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <listKeyVarDefinition>
+    <KeyVarDefinition Path="root.API_erp.[CustomKey].apport.sdfgsdfg" ParentPath="root.API_erp.[CustomKey].apport" KeyName="sdfgsdfg" TypeVariable="NC">
+      <listBindingToVariable>
+        <BindingToVariable Path="root.Orphea.[Apport].DateApport" TypeGlobalFunction="NC" paramFonction="" />
+        <BindingToVariable Path="root.ProcessData.ProcessProd.labels.NC" TypeGlobalFunction="NC" paramFonction="" />
+        <BindingToVariable Path="root.Orphea.view.[ViewPalox].Nom_adherent" TypeGlobalFunction="NC" paramFonction="" />
+        <BindingToVariable Path="root.ProcessData.[Stock].[Unit_Header].IdRefVarChar" TypeGlobalFunction="NC" paramFonction="" />
+        <BindingToVariable Path="root.Orphea.view.[ViewPalox].String_palox_libre1" TypeGlobalFunction="NC" paramFonction="" />
+      </listBindingToVariable>
+    </KeyVarDefinition>
+    <KeyVarDefinition Path="root.API_erp.[CustomKey].dataOF.test2" ParentPath="root.API_erp.[CustomKey].dataOF" KeyName="test2" KeyCode="test2" KeyLibelle="test2" TypeVariable="NC">
+      <listBindingToVariable>
+        <BindingToVariable Path="root.Orphea.view.[ViewPalox].Numero_bon_apport" TypeGlobalFunction="NC" paramFonction="" />
+        <BindingToVariable Path="root.ProcessData.[OF].[UnitJob].IdArticle" TypeGlobalFunction="NC" paramFonction="" />
+        <BindingToVariable Path="root.ProcessData.dataInterne.Repository.NC" TypeGlobalFunction="NC" paramFonction="" />
+        <BindingToVariable Path="root.API_erp.[CustomKey].apport.NC" TypeGlobalFunction="NC" paramFonction="" />
+      </listBindingToVariable>
+    </KeyVarDefinition>
+    <KeyVarDefinition Path="root.API_erp.[CustomKey].apport.autreKey" ParentPath="root.API_erp.[CustomKey].apport" KeyName="autreKey" KeyCode="autreKey" KeyLibelle="autreKey" TypeVariable="NC">
+      <listBindingToVariable>
+        <BindingToVariable Path="root.Orphea.[Apport].CodeApporteur" TypeGlobalFunction="NC" paramFonction="" />
+        <BindingToVariable Path="root.ProcessData.dataInterne.TempsReel.BoxNumber" TypeGlobalFunction="NC" paramFonction="" />
+      </listBindingToVariable>
+    </KeyVarDefinition>
+    <KeyVarDefinition Path="root.API_erp.[CustomKey].apport." ParentPath="root.API_erp.[CustomKey].apport" TypeVariable="NC">
+      <listBindingToVariable />
+    </KeyVarDefinition>
+    <KeyVarDefinition Path="root.API_erp.[CustomKey].apport.ProdicerCode" ParentPath="root.API_erp.[CustomKey].apport" KeyName="ProdicerCode" KeyCode="ProdicerCode" KeyLibelle="ProdicerCode" TypeVariable="NC">
+      <listBindingToVariable>
+        <BindingToVariable Path="root.Orphea.[Apport].CodeApporteur" TypeGlobalFunction="NC" paramFonction="" />
+        <BindingToVariable Path="root.Orphea.[Apport].Poids" TypeGlobalFunction="NC" paramFonction="" />
+        <BindingToVariable Path="root.ProcessData.[OF].[Header].LibelleOF" TypeGlobalFunction="NC" paramFonction="" />
+        <BindingToVariable Path="root.ProcessData.[Stock].[Unit_Header].Source" TypeGlobalFunction="NC" paramFonction="" />
+      </listBindingToVariable>
+    </KeyVarDefinition>
+    <KeyVarDefinition Path="root.API_erp.[CustomKey].apport." ParentPath="root.API_erp.[CustomKey].apport" TypeVariable="NC">
+      <listBindingToVariable />
+    </KeyVarDefinition>
+    <KeyVarDefinition Path="root.API_erp.[CustomKey].dataStock.tests" ParentPath="root.API_erp.[CustomKey].dataStock" KeyName="tests" KeyCode="tests" KeyLibelle="tests" TypeVariable="NC">
+      <listBindingToVariable>
+        <BindingToVariable Path="root.Orphea.[Apport].NumApport" TypeGlobalFunction="NC" paramFonction="" />
+        <BindingToVariable Path="root.ProcessData.[Stock].[Unit_Contenu].IdOF" TypeGlobalFunction="NC" paramFonction="" />
+      </listBindingToVariable>
+    </KeyVarDefinition>
+  </listKeyVarDefinition>
+</XmlConfigGlobalVariable>

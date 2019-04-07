@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XmlConfigInputExcelFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" NbCol="11" FamilleName="Bamco" ColPosForHeaderCodeInterne="1" ColPosForHeaderCodeExterne="1" ConfigOKForUpdateArticle="true">
+  <ColInfos>
+    <ColInfo ColPosition="1" ColName="Packing Item  Code" ToArticleNomCritere="PackingItemCode" ToArticleCodeCritere="PackingItemCode" ToArticleTypeCritere="KeyChoixOperateur" IsCritereFamille="true" IsMandatory="true" />
+    <ColInfo ColPosition="2" ColName="Description" ToArticleNomCritere="Description" ToArticleCodeCritere="Description" ToArticleTypeCritere="" IsCritereFamille="false" IsMandatory="true" />
+    <ColInfo ColPosition="3" ColName="Class" ToArticleNomCritere="Class" ToArticleCodeCritere="Class" ToArticleTypeCritere="" IsCritereFamille="false" IsMandatory="true" />
+    <ColInfo ColPosition="4" ColName="Inspection Group" ToArticleNomCritere="InspectionGroup" ToArticleCodeCritere="InspectionGroup" ToArticleTypeCritere="" IsCritereFamille="true" IsMandatory="true" />
+    <ColInfo ColPosition="5" ColName="Count" ToArticleNomCritere="Count" ToArticleCodeCritere="Count" ToArticleTypeCritere="" IsCritereFamille="false" IsMandatory="true" />
+    <ColInfo ColPosition="6" ColName="Inner Pack" ToArticleNomCritere="InnerPack" ToArticleCodeCritere="InnerPack" ToArticleTypeCritere="" IsCritereFamille="false" IsMandatory="true" />
+    <ColInfo ColPosition="7" ColName="Pack Type" ToArticleNomCritere="PackType" ToArticleCodeCritere="PackType" ToArticleTypeCritere="" IsCritereFamille="true" IsMandatory="true" />
+    <ColInfo ColPosition="8" ColName="Inventory" ToArticleNomCritere="Inventory" ToArticleCodeCritere="Inventory" ToArticleTypeCritere="" IsCritereFamille="true" IsMandatory="true" />
+    <ColInfo ColPosition="9" ColName="Empty 1" ToArticleNomCritere="Empty1" ToArticleCodeCritere="Empty1" ToArticleTypeCritere="" IsCritereFamille="false" IsMandatory="true" />
+    <ColInfo ColPosition="10" ColName="Net Weight" ToArticleNomCritere="NetWeight" ToArticleCodeCritere="NetWeight" ToArticleTypeCritere="KeyCalculPoidsPacking" IsCritereFamille="false" IsMandatory="true" />
+  </ColInfos>
+</XmlConfigInputExcelFile>

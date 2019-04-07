@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XmlConfigEnvironnementClient xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <NomClient>NomClient</NomClient>
+  <listEnvironnementExecution>
+    <EnvironnementExecution NomEnvironnement="DEV1" IsDefault="true">
+      <listConnexionDB>
+        <ConnexionDB NomConnectionBDD="BDDProcess" ToConnect="true" ModeConnectionString="true" NomServeur="FAUVEL-PORTABLE\SQLEXPRESS" NomDB="CADAVAL_XXProcessV3" NomModel="EF5.BdModel.ModelDBxxProcessV3" ExtraConnectionStringOdbc="" />
+      </listConnexionDB>
+      <connexionServeurPrint ToConnect="true" sServeurWCF="127.0.0.1" pathConfigSerciceMoteur="D:\ServiceMoteurImpression\Fichierini.config" IsMoteurOnThisHost="true" VersionGestionnaire="V1">
+        <ListNomImprimanteToConnect />
+      </connexionServeurPrint>
+      <connexionOrpheaWeb ToConnect="true" UrlApi="http://localhost:55673/" />
+      <configWebInterface>
+        <ListeMenuVisibles>
+          <string>showProcess</string>
+          <string>showPrinterData</string>
+        </ListeMenuVisibles>
+        <ListeShortButton>
+          <ConfigShortButton>
+            <BtnName>TPrint</BtnName>
+            <BtnClick>Printer</BtnClick>
+          </ConfigShortButton>
+        </ListeShortButton>
+      </configWebInterface>
+    </EnvironnementExecution>
+    <EnvironnementExecution NomEnvironnement="DEV2" IsDefault="true">
+      <listConnexionDB>
+        <ConnexionDB NomConnectionBDD="BDDProcess" ToConnect="true" ModeConnectionString="true" NomServeur="FAUVEL-PORTABLE\SQLEXPRESS" NomDB="CADAVAL_XXProcessV3" NomModel="BdModel.ModelDBxxProcessV3" ExtraConnectionStringOdbc="" />
+      </listConnexionDB>
+      <connexionServeurPrint ToConnect="true" sServeurWCF="127.0.0.1" pathConfigSerciceMoteur="D:\ServiceMoteurImpression\Fichierini.config" IsMoteurOnThisHost="true" VersionGestionnaire="V1">
+        <ListNomImprimanteToConnect />
+      </connexionServeurPrint>
+      <connexionOrpheaWeb ToConnect="true" UrlApi="http://localhost:55673/" />
+      <configWebInterface>
+        <ListeMenuVisibles>
+          <string>showProcess</string>
+          <string>showPrinterData</string>
+        </ListeMenuVisibles>
+        <ListeShortButton>
+          <ConfigShortButton>
+            <BtnName>TPrint</BtnName>
+            <BtnClick>Printer</BtnClick>
+          </ConfigShortButton>
+        </ListeShortButton>
+      </configWebInterface>
+    </EnvironnementExecution>
+  </listEnvironnementExecution>
+  <listTypeFileConfigNeeded>
+    <TypeFileConfigNeeded LibelleFile="ExtraParamClient" TypeFileConfig="XmlConfigExtraParamClient" NameFileConfig="ConfigExtraParamClient.xml" />
+    <TypeFileConfigNeeded LibelleFile="GLOBAL Variables" TypeFileConfig="XmlConfigGlobalVariable" NameFileConfig="ConfigGlobalVariable.xml" />
+    <TypeFileConfigNeeded LibelleFile="Variables" TypeFileConfig="XmlConfigDataVariables" NameFileConfig="ConfigDataVariables.xml" />
+    <TypeFileConfigNeeded LibelleFile="InputStock" TypeFileConfig="XmlConfigInputs" NameFileConfig="ConfigInputs.xml" />
+    <TypeFileConfigNeeded LibelleFile="Impression" TypeFileConfig="XmlConfigClientImpression" NameFileConfig="ConfigClientImpression.xml" />
+    <TypeFileConfigNeeded LibelleFile="InputArticle" TypeFileConfig="XmlConfigInputExcelFile" NameFileConfig="ConfigInputExcelFile.xml" />
+  </listTypeFileConfigNeeded>
+</XmlConfigEnvironnementClient>
