@@ -3,3 +3,9 @@ C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebSite\bin\WebSite.dll
 C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebSite\bin\WebSite.pdb
 C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebSite\obj\Debug\WebSite.dll
 C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebSite\obj\Debug\WebSite.pdb
+D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebSite\bin\WebSite.dll.config
+D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebSite\bin\WebSite.dll
+D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebSite\bin\WebSite.pdb
+D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebSite\obj\Debug\WebSite.dll
+D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebSite\obj\Debug\WebSite.pdb
+D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebSite\obj\Debug\WebSite.csprojResolveAssemblyReference.cache

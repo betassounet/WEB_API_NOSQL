@@ -1,0 +1,7 @@
+D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_NoSQL_LiteDB\bin\Debug\_DAL_NoSQL_LiteDB.dll
+D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_NoSQL_LiteDB\bin\Debug\_DAL_NoSQL_LiteDB.pdb
+D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_NoSQL_LiteDB\obj\Debug\_DAL_NoSQL_LiteDB.csprojResolveAssemblyReference.cache
+D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_NoSQL_LiteDB\obj\Debug\_DAL_NoSQL_LiteDB.dll
+D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_NoSQL_LiteDB\obj\Debug\_DAL_NoSQL_LiteDB.pdb
+D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_NoSQL_LiteDB\bin\Debug\LiteDB.dll
+D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_NoSQL_LiteDB\bin\Debug\LiteDB.xml

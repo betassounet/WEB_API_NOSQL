@@ -82,6 +82,7 @@
     <Reference Include="System.Xml.Linq" />
   </ItemGroup>
   <ItemGroup>
+    <Content Include="BDD_NoSql\LisezMoi.txt" />
     <Content Include="ConfigFiles\ConfigEnvironnementSession.xml" />
     <Content Include="ConfigFiles\Manson\ConfigEnvironnementClient.xml" />
     <Content Include="ConfigFiles\Manson\HistoEvent.xml" />
@@ -102,6 +103,7 @@
     <Compile Include="App_Start\WebApiConfig.cs" />
     <Compile Include="Controllers\ConfigController.cs" />
     <Compile Include="Controllers\MaintenanceController.cs" />
+    <Compile Include="Controllers\NoSqlController.cs" />
     <Compile Include="Controllers\UserIdentityController.cs" />
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
@@ -122,6 +124,10 @@
     <Folder Include="Models\" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\_DAL_NoSQL_LiteDB\_DAL_NoSQL_LiteDB.csproj">
+      <Project>{9cf91677-5eec-4b21-940c-21931d9c9a32}</Project>
+      <Name>_DAL_NoSQL_LiteDB</Name>
+    </ProjectReference>
     <ProjectReference Include="..\_GLOBAL\_GLOBAL.csproj">
       <Project>{5c64f863-574a-4f83-a80c-d7b7d9061c80}</Project>
       <Name>_GLOBAL</Name>

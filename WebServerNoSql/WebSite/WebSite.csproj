@@ -57,6 +57,8 @@
     <Reference Include="System.Xml.Linq" />
   </ItemGroup>
   <ItemGroup>
+    <Content Include="app\app.NoSqlEval\nosqlEval.html" />
+    <Content Include="app\app.NoSqlEval\nosqlEval.js" />
     <Content Include="css\MaterialIcons-Regular.eot" />
     <Content Include="css\MaterialIcons-Regular.ttf" />
     <Content Include="css\MaterialIcons-Regular.woff" />

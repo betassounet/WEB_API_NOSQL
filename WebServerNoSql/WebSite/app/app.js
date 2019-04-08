@@ -10,8 +10,10 @@
 
 
     app.factory('GlobalService', function () {
+        //var base_WebAPI_URL = "http://localhost:50163/";
+        var base_WebAPI_URL = "http://localhost:50163/";
         return {
-            base_WebAPI_URL: "http://localhost:50163/"
+            base_WebAPI_URL: base_WebAPI_URL
         };
     });
 
@@ -25,9 +27,17 @@
     // Config routes
     app.config(['$routeProvider', '$locationProvider', '$mdThemingProvider', function ($routeProvider, $locationProvider, $mdThemingProvider) {
 
+        //black background color
+        var black = $mdThemingProvider.extendPalette('grey', {'A100': '000000'});
+        $mdThemingProvider.definePalette('black', black);
+
         //Themes
         $mdThemingProvider.theme('theme-maf').backgroundPalette('grey').dark();
         $mdThemingProvider.theme('theme-maf').primaryPalette('green').accentPalette('orange');
+
+        $mdThemingProvider.theme('theme-ffl').backgroundPalette('grey').dark();
+        $mdThemingProvider.theme('theme-ffl').primaryPalette('black').accentPalette('orange');
+
         $mdThemingProvider.theme('dark-orange').backgroundPalette('orange').dark();
         $mdThemingProvider.theme('dark-purple').backgroundPalette('deep-purple').dark();
         $mdThemingProvider.theme('dark-blue').backgroundPalette('blue').dark();
@@ -58,6 +68,10 @@
             resolve: { viewName: function () { return { url: 'Documents/TODO.pdf', titre: 'Titre Id' } } }  // TEST aussi pour passage d'info via le viewName
         });
 
+        $routeProvider.when('/NoSQLEval', {
+            templateUrl: 'app/app.NoSqlEval/nosqlEval.html',
+            controller: 'NoSQLEvalCtrl',
+        });
 
         $routeProvider.otherwise({
             redirectTo: '/'
@@ -86,17 +100,16 @@
         $scope.VisuMenu = false;
 
         var BASE_URL_API = GlobalService.base_WebAPI_URL;
-        //var config = {
-        //    headers: {
-        //        //"Content-Type": "application/json",
-        //        'Access-Control-Allow-Origin': '*',
-        //    }
-        //}
 
         activate();
         function activate() {
+            GetMyUserIdentity();
+        }
+
+
+        function GetMyUserIdentity() {
             var param = {
-                action:''
+                action: ''
             }
 
             //$http.post(BASE_URL_API + "api/UserIdentity/GetMyUserIdentity", param, config).then(function (response) {
@@ -108,7 +121,7 @@
                     alert("autoroute vers :" + Identity.AutoRouteURL);
                 }
             }, function (data) {
-                alert("Probleme appel Web API sur URL : " + BASE_URL_API +"\n voir CORS policy \nNo Access Control Allow Origin header on requested ressource ");
+                alert("Probleme appel Web API sur URL : " + BASE_URL_API +"\nAdapter URL Base Web API ou \n voir CORS policy ??");
             });
         }
     }
