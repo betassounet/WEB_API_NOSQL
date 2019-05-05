@@ -5,3 +5,10 @@ D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_NoSQL_LiteDB\obj\Debug\_DAL_NoSQL_L
 D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_NoSQL_LiteDB\obj\Debug\_DAL_NoSQL_LiteDB.pdb
 D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_NoSQL_LiteDB\bin\Debug\LiteDB.dll
 D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_NoSQL_LiteDB\bin\Debug\LiteDB.xml
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_NoSQL_LiteDB\bin\Debug\_DAL_NoSQL_LiteDB.dll
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_NoSQL_LiteDB\bin\Debug\_DAL_NoSQL_LiteDB.pdb
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_NoSQL_LiteDB\bin\Debug\LiteDB.dll
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_NoSQL_LiteDB\bin\Debug\LiteDB.xml
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_NoSQL_LiteDB\obj\Debug\_DAL_NoSQL_LiteDB.csprojResolveAssemblyReference.cache
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_NoSQL_LiteDB\obj\Debug\_DAL_NoSQL_LiteDB.dll
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_NoSQL_LiteDB\obj\Debug\_DAL_NoSQL_LiteDB.pdb

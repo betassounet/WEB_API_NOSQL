@@ -35,3 +35,4 @@ D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_GLOBAL\bin\Debug\ExcelPackage.dll
 D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_GLOBAL\obj\Debug\_GLOBAL.dll
 D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_GLOBAL\obj\Debug\_GLOBAL.pdb
 D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_GLOBAL\obj\Debug\_GLOBAL.csprojResolveAssemblyReference.cache
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_GLOBAL\obj\Debug\_GLOBAL.csprojResolveAssemblyReference.cache

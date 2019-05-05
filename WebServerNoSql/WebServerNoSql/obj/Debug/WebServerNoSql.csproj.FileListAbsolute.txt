@@ -50,3 +50,11 @@ D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\bin\_DAL_NoSQL_LiteDB.dll
 D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\bin\LiteDB.dll
 D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\bin\_DAL_NoSQL_LiteDB.pdb
 D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\bin\LiteDB.xml
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\bin\_DAL_NoSQL_LiteDB.dll
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\bin\LiteDB.dll
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\bin\_DAL_NoSQL_LiteDB.pdb
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\bin\LiteDB.xml
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\bin\_DAL_MongoDB.dll
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\bin\MongoDB.Driver.dll
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\bin\MongoDB.Bson.dll
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\bin\_DAL_MongoDB.pdb

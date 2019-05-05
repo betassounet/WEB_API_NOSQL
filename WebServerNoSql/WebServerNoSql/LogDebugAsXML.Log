@@ -56,3 +56,23 @@
 <XmlLineLog Sender="SingleSessionConfig" dt="2019-04-08T15:57:34.5774742+02:00" message="@FirstInit : Config Environnement Client EXISTE : D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\configFiles\ConfigEnvironnementSession.xml"/>
 <XmlLineLog Sender="SingleSessionConfig" dt="2019-04-08T15:57:34.6534786+02:00" message="@FirstInit : configEnvironnementSession OK / AutoStart : True/  client Name : Manson"/>
 <XmlLineLog Sender="SingleSessionConfig" dt="2019-04-08T15:57:34.6604790+02:00" message="@GetDirectoryFile : Environnement Global Existe : D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\configFiles\Manson"/>
+<XmlLineLog Sender="Demarrage" dt="2019-05-04T22:11:35.8943659+02:00" message="Demarrage de l'application, fichier log existe deja"/>
+<XmlLineLog Sender="GlobalAsax" dt="2019-05-04T22:11:35.9193702+02:00" message="@Application_Start"/>
+<XmlLineLog Sender="SingleSessionConfig" dt="2019-05-04T22:11:35.9323667+02:00" message="@FirstInit : Config Environnement Client EXISTE : C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\configFiles\ConfigEnvironnementSession.xml"/>
+<XmlLineLog Sender="SingleSessionConfig" dt="2019-05-04T22:11:36.2393667+02:00" message="@FirstInit : configEnvironnementSession OK / AutoStart : True/  client Name : Manson"/>
+<XmlLineLog Sender="SingleSessionConfig" dt="2019-05-04T22:11:36.2503663+02:00" message="@GetDirectoryFile : Environnement Global Existe : C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\configFiles\Manson"/>
+<XmlLineLog Sender="Demarrage" dt="2019-05-04T22:28:55.6693697+02:00" message="Demarrage de l'application, fichier log existe deja"/>
+<XmlLineLog Sender="GlobalAsax" dt="2019-05-04T22:28:55.6743721+02:00" message="@Application_Start"/>
+<XmlLineLog Sender="SingleSessionConfig" dt="2019-05-04T22:28:55.6913698+02:00" message="@FirstInit : Config Environnement Client EXISTE : C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\configFiles\ConfigEnvironnementSession.xml"/>
+<XmlLineLog Sender="SingleSessionConfig" dt="2019-05-04T22:28:55.9123677+02:00" message="@FirstInit : configEnvironnementSession OK / AutoStart : True/  client Name : Manson"/>
+<XmlLineLog Sender="SingleSessionConfig" dt="2019-05-04T22:28:55.9163690+02:00" message="@GetDirectoryFile : Environnement Global Existe : C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\configFiles\Manson"/>
+<XmlLineLog Sender="Demarrage" dt="2019-05-05T11:02:08.4189621+02:00" message="Demarrage de l'application, fichier log existe deja"/>
+<XmlLineLog Sender="GlobalAsax" dt="2019-05-05T11:02:08.4229651+02:00" message="@Application_Start"/>
+<XmlLineLog Sender="SingleSessionConfig" dt="2019-05-05T11:02:08.4399627+02:00" message="@FirstInit : Config Environnement Client EXISTE : C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\configFiles\ConfigEnvironnementSession.xml"/>
+<XmlLineLog Sender="SingleSessionConfig" dt="2019-05-05T11:02:08.6399647+02:00" message="@FirstInit : configEnvironnementSession OK / AutoStart : True/  client Name : Manson"/>
+<XmlLineLog Sender="SingleSessionConfig" dt="2019-05-05T11:02:08.6439646+02:00" message="@GetDirectoryFile : Environnement Global Existe : C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\configFiles\Manson"/>
+<XmlLineLog Sender="Demarrage" dt="2019-05-05T11:13:48.5611762+02:00" message="Demarrage de l'application, fichier log existe deja"/>
+<XmlLineLog Sender="GlobalAsax" dt="2019-05-05T11:13:48.5641755+02:00" message="@Application_Start"/>
+<XmlLineLog Sender="SingleSessionConfig" dt="2019-05-05T11:13:48.5801756+02:00" message="@FirstInit : Config Environnement Client EXISTE : C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\configFiles\ConfigEnvironnementSession.xml"/>
+<XmlLineLog Sender="SingleSessionConfig" dt="2019-05-05T11:13:48.7791760+02:00" message="@FirstInit : configEnvironnementSession OK / AutoStart : True/  client Name : Manson"/>
+<XmlLineLog Sender="SingleSessionConfig" dt="2019-05-05T11:13:48.7821742+02:00" message="@GetDirectoryFile : Environnement Global Existe : C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\configFiles\Manson"/>

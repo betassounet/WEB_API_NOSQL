@@ -1,0 +1,6 @@
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_MongoDB\bin\Debug\_DAL_MongoDB.dll
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_MongoDB\bin\Debug\_DAL_MongoDB.pdb
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_MongoDB\bin\Debug\MongoDB.Bson.dll
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_MongoDB\bin\Debug\MongoDB.Driver.dll
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_MongoDB\obj\Debug\_DAL_MongoDB.dll
+C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\_DAL_MongoDB\obj\Debug\_DAL_MongoDB.pdb

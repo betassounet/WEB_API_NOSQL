@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio 2013
-VisualStudioVersion = 12.0.21005.1
+VisualStudioVersion = 12.0.40629.0
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebServerNoSql", "WebServerNoSql\WebServerNoSql.csproj", "{75261616-4F0A-41F1-BB4A-028AE7D73CA5}"
 EndProject
@@ -10,6 +10,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebSite", "WebSite\WebSite.csproj", "{D2FB0168-E4B2-4FFF-ADCA-14D0201EA209}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "_DAL_NoSQL_LiteDB", "_DAL_NoSQL_LiteDB\_DAL_NoSQL_LiteDB.csproj", "{9CF91677-5EEC-4B21-940C-21931D9C9A32}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "_DAL_MongoDB", "_DAL_MongoDB\_DAL_MongoDB.csproj", "{916C6FE7-A1F7-4844-AEEE-F4B76AE9291B}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -33,6 +35,10 @@ Global
 		{9CF91677-5EEC-4B21-940C-21931D9C9A32}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{9CF91677-5EEC-4B21-940C-21931D9C9A32}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{9CF91677-5EEC-4B21-940C-21931D9C9A32}.Release|Any CPU.Build.0 = Release|Any CPU
+		{916C6FE7-A1F7-4844-AEEE-F4B76AE9291B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{916C6FE7-A1F7-4844-AEEE-F4B76AE9291B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{916C6FE7-A1F7-4844-AEEE-F4B76AE9291B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{916C6FE7-A1F7-4844-AEEE-F4B76AE9291B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

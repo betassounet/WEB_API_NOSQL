@@ -1,4 +1,5 @@
-﻿using _DAL_NoSQL_LiteDB;
+﻿using _DAL_MongoDB;
+using _DAL_NoSQL_LiteDB;
 using _GLOBAL.Utils.Performance;
 using System;
 using System.Collections.Generic;
@@ -18,6 +19,16 @@ namespace WebServerNoSql.Controllers
         public RepTestNoSql TestNoSQL(ParamTestNoSql param)  {
             var sw = SinglePerformanceLogger.Instance().StartStopWatch(HttpContext.Current.Request);
             var returnValue = SingleNoSqlLiteDB.Instance().TestNoSQL(param);
+            returnValue.ExecutionTimeMs = SinglePerformanceLogger.Instance().StopStopWatch(sw);
+            return returnValue;
+        }
+
+
+        [EnableCors(origins: "http://localhost:50294", headers: "*", methods: "*")]
+        [HttpPost]
+        public RepMongDB TestMongoDB(ParamTestMongoDB param) {
+            var sw = SinglePerformanceLogger.Instance().StartStopWatch(HttpContext.Current.Request);
+            var returnValue = SingleMongoDB.Instance().TestMongoDB(param);
             returnValue.ExecutionTimeMs = SinglePerformanceLogger.Instance().StopStopWatch(sw);
             return returnValue;
         }

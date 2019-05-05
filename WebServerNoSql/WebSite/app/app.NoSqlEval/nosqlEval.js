@@ -20,6 +20,14 @@
                 $scope.RepTestNoSQL = response.data;
             });
         }
+
+
+        $scope.TestMongoDB = function (action) {
+            var param = { sAction: action };
+            $http.post(BASE_URL_API + "api/NoSql/TestMongoDB", param).then(function (response) {
+                $scope.RepTestMongoDB = response.data;
+            });
+        }
     }
 
 })();

@@ -124,6 +124,10 @@
     <Folder Include="Models\" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\_DAL_MongoDB\_DAL_MongoDB.csproj">
+      <Project>{916c6fe7-a1f7-4844-aeee-f4b76ae9291b}</Project>
+      <Name>_DAL_MongoDB</Name>
+    </ProjectReference>
     <ProjectReference Include="..\_DAL_NoSQL_LiteDB\_DAL_NoSQL_LiteDB.csproj">
       <Project>{9cf91677-5eec-4b21-940c-21931d9c9a32}</Project>
       <Name>_DAL_NoSQL_LiteDB</Name>
