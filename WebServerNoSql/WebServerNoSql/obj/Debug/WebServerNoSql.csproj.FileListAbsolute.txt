@@ -58,3 +58,7 @@ C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\bin\_DAL_MongoDB.dll
 C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\bin\MongoDB.Driver.dll
 C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\bin\MongoDB.Bson.dll
 C:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\bin\_DAL_MongoDB.pdb
+D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\bin\_DAL_MongoDB.dll
+D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\bin\MongoDB.Driver.dll
+D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\bin\MongoDB.Bson.dll
+D:\GIT2019\WEB_API_NOSQL\WebServerNoSql\WebServerNoSql\bin\_DAL_MongoDB.pdb
